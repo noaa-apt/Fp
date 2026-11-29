@@ -1,0 +1,1758 @@
+[
+  {
+    "name": "AWS Access Key ID",
+    "regex": "AKIA[0-9A-Z]{16}"
+  },
+  {
+    "name": "AWS Secret Access Key",
+    "regex": "(?i)aws(.{0,20})?(secret|access)?(.{0,20})?['\"][0-9a-zA-Z/+]{40}['\"]"
+  },
+  {
+    "name": "AWS Session Token",
+    "regex": "(?i)aws(.{0,20})?session(.{0,20})?token['\"][A-Za-z0-9/+=]{100,}['\"]"
+  },
+  {
+    "name": "Google API Key",
+    "regex": "AIza[0-9A-Za-z\\-_]{35}"
+  },
+  {
+    "name": "Google OAuth Access Token",
+    "regex": "ya29\\.[0-9A-Za-z\\-_]+"
+  },
+  {
+    "name": "GitHub Personal Access Token",
+    "regex": "ghp_[0-9a-zA-Z]{36}"
+  },
+  {
+    "name": "GitHub OAuth Access Token",
+    "regex": "gho_[0-9a-zA-Z]{36}"
+  },
+  {
+    "name": "GitHub App Token",
+    "regex": "(ghu|ghs)_[0-9a-zA-Z]{36}"
+  },
+  {
+    "name": "GitHub Refresh Token",
+    "regex": "ghr_[0-9a-zA-Z]{76}"
+  },
+  {
+    "name": "GitLab Personal Access Token",
+    "regex": "glpat-[0-9a-zA-Z\\-_]{20}"
+  },
+  {
+    "name": "Slack Token",
+    "regex": "xox[baprs]-[0-9a-zA-Z]{10,48}"
+  },
+  {
+    "name": "Slack Webhook",
+    "regex": "https://hooks\\.slack\\.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}"
+  },
+  {
+    "name": "Stripe Live Secret Key",
+    "regex": "sk_live_[0-9a-zA-Z]{24}"
+  },
+  {
+    "name": "Stripe Test Secret Key",
+    "regex": "sk_test_[0-9a-zA-Z]{24}"
+  },
+  {
+    "name": "Stripe Live Publishable Key",
+    "regex": "pk_live_[0-9a-zA-Z]{24}"
+  },
+  {
+    "name": "Stripe Restricted Key",
+    "regex": "rk_live_[0-9a-zA-Z]{24}"
+  },
+  {
+    "name": "Twilio API Key",
+    "regex": "SK[0-9a-fA-F]{32}"
+  },
+  {
+    "name": "Twilio Account SID",
+    "regex": "AC[a-z0-9]{32}"
+  },
+  {
+    "name": "SendGrid API Key",
+    "regex": "SG\\.[0-9A-Za-z\\-_]{22}\\.[0-9A-Za-z\\-_]{43}"
+  },
+  {
+    "name": "Mailgun API Key",
+    "regex": "key-[0-9a-zA-Z]{32}"
+  },
+  {
+    "name": "Mailchimp API Key",
+    "regex": "[0-9a-f]{32}-us[0-9]{1,2}"
+  },
+  {
+    "name": "Heroku API Key",
+    "regex": "[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"
+  },
+  {
+    "name": "DigitalOcean Access Token",
+    "regex": "dop_v1_[a-f0-9]{64}"
+  },
+  {
+    "name": "DigitalOcean Personal Access Token",
+    "regex": "doo_v1_[a-f0-9]{64}"
+  },
+  {
+    "name": "Shopify Access Token",
+    "regex": "shpat_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Shopify Shared Secret",
+    "regex": "shpss_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Shopify Private App Password",
+    "regex": "shppa_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Shopify Custom App Access Token",
+    "regex": "shpca_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Square Access Token",
+    "regex": "sq0atp-[0-9A-Za-z\\-_]{22}"
+  },
+  {
+    "name": "Square OAuth Secret",
+    "regex": "sq0csp-[0-9A-Za-z\\-_]{43}"
+  },
+  {
+    "name": "PayPal Braintree Access Token",
+    "regex": "access_token\\$production\\$[0-9a-z]{16}\\$[0-9a-f]{32}"
+  },
+  {
+    "name": "Facebook Access Token",
+    "regex": "EAACEdEose0cBA[0-9A-Za-z]+"
+  },
+  {
+    "name": "Twitter Bearer Token",
+    "regex": "AAAAAAAAAAAAAAAAAAAAA[0-9A-Za-z%]{30,}"
+  },
+  {
+    "name": "Twitter Access Token",
+    "regex": "[0-9]{15,25}-[0-9a-zA-Z]{20,40}"
+  },
+  {
+    "name": "Discord Bot Token",
+    "regex": "[MN][A-Za-z\\d]{23}\\.[\\w-]{6}\\.[\\w-]{27}"
+  },
+  {
+    "name": "Discord Webhook",
+    "regex": "https://discord(?:app)?\\.com/api/webhooks/[0-9]+/[A-Za-z0-9\\-_]+"
+  },
+  {
+    "name": "Telegram Bot Token",
+    "regex": "[0-9]{8,10}:[A-Za-z0-9_-]{35}"
+  },
+  {
+    "name": "JWT Token",
+    "regex": "eyJ[A-Za-z0-9_-]*\\.[A-Za-z0-9._-]*\\.[A-Za-z0-9._-]*"
+  },
+  {
+    "name": "RSA Private Key",
+    "regex": "-----BEGIN RSA PRIVATE KEY-----"
+  },
+  {
+    "name": "SSH Private Key",
+    "regex": "-----BEGIN OPENSSH PRIVATE KEY-----"
+  },
+  {
+    "name": "PGP Private Key",
+    "regex": "-----BEGIN PGP PRIVATE KEY BLOCK-----"
+  },
+  {
+    "name": "Generic Private Key",
+    "regex": "-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----"
+  },
+  {
+    "name": "Generic Secret",
+    "regex": "(?i)(secret|password|passwd|pwd|token|api[_-]?key|apikey|auth)[\\s=:\"']{0,10}[A-Za-z0-9/+=]{16,}"
+  },
+  {
+    "name": "Basic Auth Credentials",
+    "regex": "(?i)basic\\s+[A-Za-z0-9+/=]{20,}"
+  },
+  {
+    "name": "Bearer Token",
+    "regex": "(?i)bearer\\s+[A-Za-z0-9\\-._~+/]+=*"
+  },
+  {
+    "name": "Azure Storage Account Key",
+    "regex": "(?i)DefaultEndpointsProtocol=https;AccountName=[^;]+;AccountKey=[A-Za-z0-9+/=]{88}"
+  },
+  {
+    "name": "Azure Client Secret",
+    "regex": "(?i)(azure|client)[_-]?(secret|password)[\\s=:\"']{0,10}[A-Za-z0-9~._-]{20,}"
+  },
+  {
+    "name": "MongoDB Connection String",
+    "regex": "mongodb(?:\\+srv)?://[^\\s\"']+"
+  },
+  {
+    "name": "PostgreSQL Connection String",
+    "regex": "postgres(?:ql)?://[^\\s\"']+"
+  },
+  {
+    "name": "MySQL Connection String",
+    "regex": "mysql://[^\\s\"']+"
+  },
+  {
+    "name": "Redis Connection String",
+    "regex": "redis://[^\\s\"']+"
+  },
+  {
+    "name": "NPM Token",
+    "regex": "npm_[A-Za-z0-9]{36}"
+  },
+  {
+    "name": "PyPI Token",
+    "regex": "pypi-[A-Za-z0-9_]{20,}"
+  },
+  {
+    "name": "Artifactory API Key",
+    "regex": "AKC[a-zA-Z0-9]{10,}"
+  },
+  {
+    "name": "Cloudflare API Key",
+    "regex": "(?i)cloudflare.{0,20}['\"][0-9a-f]{37}['\"]"
+  },
+  {
+    "name": "Cloudflare Global API Key",
+    "regex": "[0-9a-f]{37}"
+  },
+  {
+    "name": "Algolia API Key",
+    "regex": "(?i)algolia.{0,20}['\"][a-f0-9]{32}['\"]"
+  },
+  {
+    "name": "Asana Personal Access Token",
+    "regex": "0/[0-9a-z]{32}"
+  },
+  {
+    "name": "Atlassian API Token",
+    "regex": "(?i)atlassian.{0,30}['\"][A-Za-z0-9]{24}['\"]"
+  },
+  {
+    "name": "Bitbucket App Password",
+    "regex": "(?i)bitbucket.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "CircleCI Token",
+    "regex": "(?i)circle.{0,20}['\"][0-9a-f]{40}['\"]"
+  },
+  {
+    "name": "Codecov Token",
+    "regex": "(?i)codecov.{0,20}['\"][0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}['\"]"
+  },
+  {
+    "name": "Datadog API Key",
+    "regex": "(?i)datadog.{0,20}['\"][a-f0-9]{32}['\"]"
+  },
+  {
+    "name": "Dropbox Access Token",
+    "regex": "sl\\.[A-Za-z0-9_-]{100,}"
+  },
+  {
+    "name": "Firebase Database URL",
+    "regex": "https://[a-z0-9-]+\\.firebaseio\\.com"
+  },
+  {
+    "name": "Firebase Cloud Messaging Server Key",
+    "regex": "AAAA[A-Za-z0-9_-]{7}:[A-Za-z0-9_-]{140}"
+  },
+  {
+    "name": "GitHub Fine-Grained PAT",
+    "regex": "github_pat_[0-9a-zA-Z_]{82}"
+  },
+  {
+    "name": "Hashicorp Vault Token",
+    "regex": "hvs\\.[A-Za-z0-9_-]{90,}"
+  },
+  {
+    "name": "Hashicorp Terraform Token",
+    "regex": "(?i)terraform.{0,20}['\"][A-Za-z0-9.]{20,}['\"]"
+  },
+  {
+    "name": "Hugging Face Token",
+    "regex": "hf_[A-Za-z0-9]{34}"
+  },
+  {
+    "name": "Intercom Access Token",
+    "regex": "(?i)intercom.{0,20}['\"][a-zA-Z0-9]{40,}['\"]"
+  },
+  {
+    "name": "Linear API Key",
+    "regex": "lin_api_[A-Za-z0-9]{40}"
+  },
+  {
+    "name": "Notion Integration Token",
+    "regex": "secret_[A-Za-z0-9]{43}"
+  },
+  {
+    "name": "Okta API Token",
+    "regex": "00[A-Za-z0-9_-]{40}"
+  },
+  {
+    "name": "PlanetScale Password",
+    "regex": "pscale_pw_[A-Za-z0-9]{40,}"
+  },
+  {
+    "name": "Postman API Key",
+    "regex": "PMAK-[0-9a-f]{24}-[0-9a-f]{34}"
+  },
+  {
+    "name": "Pulumi Access Token",
+    "regex": "pul-[a-f0-9]{40}"
+  },
+  {
+    "name": "Sentry Auth Token",
+    "regex": "(?i)sentry.{0,20}['\"][a-f0-9]{64}['\"]"
+  },
+  {
+    "name": "Shopify Private App API Key",
+    "regex": "shpss_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Travis CI Token",
+    "regex": "(?i)travis.{0,20}['\"][A-Za-z0-9]{22}['\"]"
+  },
+  {
+    "name": "Vercel Token",
+    "regex": "(?i)vercel.{0,20}['\"][A-Za-z0-9]{24}['\"]"
+  },
+  {
+    "name": "Yarn NPM Token",
+    "regex": "npm_[A-Za-z0-9]{36}"
+  },
+  {
+    "name": "Generic High Entropy String",
+    "regex": "(?i)(key|token|secret|password|passwd|pwd|auth)[\\s=:\"']{1,12}[A-Za-z0-9/+=]{32,}"
+  },
+  {
+    "name": "Base64 Encoded Secret (long)",
+    "regex": "(?:[A-Za-z0-9+/]{4}){20,}(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?"
+  },
+  {
+    "name": "Hex Encoded Secret (64+)",
+    "regex": "(?i)[a-f0-9]{64,}"
+  },
+  {
+    "name": "URL with Credentials",
+    "regex": "https?://[^:\\s]+:[^@\\s]+@[^\\s\"']+"
+  },
+  {
+    "name": "Hardcoded Password Assignment",
+    "regex": "(?i)(password|passwd|pwd)\\s*[=:]\\s*['\"][^'\"]{8,}['\"]"
+  },
+  {
+    "name": "Hardcoded API Key Assignment",
+    "regex": "(?i)(api[_-]?key|apikey)\\s*[=:]\\s*['\"][A-Za-z0-9_\\-]{16,}['\"]"
+  },
+  {
+    "name": "Hardcoded Token Assignment",
+    "regex": "(?i)(access[_-]?token|auth[_-]?token|bearer[_-]?token)\\s*[=:]\\s*['\"][A-Za-z0-9_\\-.]{20,}['\"]"
+  },
+  {
+    "name": "AWS MWS Auth Token",
+    "regex": "amzn\\.mws\\.[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+  },
+  {
+    "name": "Facebook Secret Key",
+    "regex": "(?i)facebook.{0,30}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Twitter Consumer Key",
+    "regex": "(?i)twitter.{0,30}['\"][0-9a-zA-Z]{15,25}['\"]"
+  },
+  {
+    "name": "Twitter Consumer Secret",
+    "regex": "(?i)twitter.{0,30}['\"][0-9a-zA-Z]{35,50}['\"]"
+  },
+  {
+    "name": "LinkedIn Client ID",
+    "regex": "(?i)linkedin.{0,30}['\"][0-9a-z]{12,16}['\"]"
+  },
+  {
+    "name": "LinkedIn Client Secret",
+    "regex": "(?i)linkedin.{0,30}['\"][0-9a-zA-Z]{16}['\"]"
+  },
+  {
+    "name": "Salesforce Access Token",
+    "regex": "00D[0-9A-Za-z]{12,15}![0-9A-Za-z._]{40,}"
+  },
+  {
+    "name": "Zoho Auth Token",
+    "regex": "(?i)zoho.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Plaid Access Token",
+    "regex": "access-(?:sandbox|development|production)-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+  },
+  {
+    "name": "Plaid Secret",
+    "regex": "(?i)plaid.{0,20}['\"][0-9a-f]{30}['\"]"
+  },
+  {
+    "name": "Razorpay Key ID",
+    "regex": "rzp_(?:live|test)_[A-Za-z0-9]{14}"
+  },
+  {
+    "name": "Razorpay Key Secret",
+    "regex": "(?i)razorpay.{0,20}['\"][A-Za-z0-9]{24}['\"]"
+  },
+  {
+    "name": "Cashfree App ID",
+    "regex": "(?i)cashfree.{0,20}['\"][0-9]{10,}['\"]"
+  },
+  {
+    "name": "Cashfree Secret Key",
+    "regex": "(?i)cashfree.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Flutterwave Secret Key",
+    "regex": "FLWSECK[_-][A-Za-z0-9]{10,}"
+  },
+  {
+    "name": "Paystack Secret Key",
+    "regex": "sk_(?:live|test)_[A-Za-z0-9]{30,}"
+  },
+  {
+    "name": "Generic UUID Secret",
+    "regex": "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+  },
+  {
+    "name": "Generic Long Base64",
+    "regex": "[A-Za-z0-9+/]{60,}={0,2}"
+  },
+  {
+    "name": "Potential Password in URL",
+    "regex": "[?&](password|passwd|pwd|pass|token|key)=[^&\\s\"']{8,}"
+  },
+  {
+    "name": "Potential Secret in Query Param",
+    "regex": "[?&](api_key|apikey|access_token|auth_token|secret)=[^&\\s\"']{10,}"
+  },
+  {
+    "name": "Docker Hub Access Token",
+    "regex": "dckr_pat_[A-Za-z0-9_-]{20,}"
+  },
+  {
+    "name": "GitLab CI Job Token",
+    "regex": "glcbt-[0-9a-zA-Z\\-_]{20,}"
+  },
+  {
+    "name": "GitLab Runner Token",
+    "regex": "GR1348941[0-9a-zA-Z\\-_]{20,}"
+  },
+  {
+    "name": "SonarQube Token",
+    "regex": "sqp_[a-f0-9]{40}"
+  },
+  {
+    "name": "SonarCloud Token",
+    "regex": "sqc_[a-f0-9]{40}"
+  },
+  {
+    "name": "New Relic License Key",
+    "regex": "NRAK-[A-Z0-9]{27}"
+  },
+  {
+    "name": "New Relic Insights Key",
+    "regex": "NRAI-[A-Z0-9]{27}"
+  },
+  {
+    "name": "Segment Write Key",
+    "regex": "(?i)segment.{0,20}['\"][A-Za-z0-9]{32}['\"]"
+  },
+  {
+    "name": "Amplitude API Key",
+    "regex": "(?i)amplitude.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Mixpanel Token",
+    "regex": "(?i)mixpanel.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Sentry DSN",
+    "regex": "https://[0-9a-f]{32}@o[0-9]+\\.ingest\\.sentry\\.io/[0-9]+"
+  },
+  {
+    "name": "Bugsnag API Key",
+    "regex": "(?i)bugsnag.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Rollbar Access Token",
+    "regex": "(?i)rollbar.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Airtable API Key",
+    "regex": "key[A-Za-z0-9]{14}"
+  },
+  {
+    "name": "Contentful Access Token",
+    "regex": "(?i)contentful.{0,20}['\"][A-Za-z0-9_-]{43}['\"]"
+  },
+  {
+    "name": "Contentful Management Token",
+    "regex": "CFPAT-[A-Za-z0-9_-]{43}"
+  },
+  {
+    "name": "Shopify Partner API Token",
+    "regex": "shpua_[a-fA-F0-9]{32}"
+  },
+  {
+    "name": "Fastly API Token",
+    "regex": "(?i)fastly.{0,20}['\"][A-Za-z0-9_-]{32}['\"]"
+  },
+  {
+    "name": "Netlify Access Token",
+    "regex": "(?i)netlify.{0,20}['\"][A-Za-z0-9_-]{40,}['\"]"
+  },
+  {
+    "name": "Supabase Service Role Key",
+    "regex": "eyJ[A-Za-z0-9_-]+\\.eyJ[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+"
+  },
+  {
+    "name": "Supabase Anon Key",
+    "regex": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\\.[A-Za-z0-9_-]+\\.[A-Za-z0-9_-]+"
+  },
+  {
+    "name": "Anthropic API Key",
+    "regex": "sk-ant-[A-Za-z0-9\\-_]{20,}"
+  },
+  {
+    "name": "OpenAI API Key",
+    "regex": "sk-[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "OpenAI Organization Key",
+    "regex": "org-[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Cohere API Key",
+    "regex": "(?i)cohere.{0,20}['\"][A-Za-z0-9]{40}['\"]"
+  },
+  {
+    "name": "Replicate API Token",
+    "regex": "r8_[A-Za-z0-9]{37}"
+  },
+  {
+    "name": "Stability AI Key",
+    "regex": "sk-[A-Za-z0-9]{48}"
+  },
+  {
+    "name": "HuggingFace Inference Token",
+    "regex": "hf_[A-Za-z0-9]{34}"
+  },
+  {
+    "name": "Generic sk- Style Key",
+    "regex": "sk-[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Generic pk- Style Key",
+    "regex": "pk_[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Generic rk- Style Key",
+    "regex": "rk_[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Generic xox- Style Token",
+    "regex": "xox[a-z]-[0-9a-zA-Z-]{10,}"
+  },
+  {
+    "name": "Potential Credit Card (testing only)",
+    "regex": "\\b(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14}|3[47][0-9]{13}|6(?:011|5[0-9]{2})[0-9]{12})\\b"
+  },
+  {
+    "name": "SSN Pattern (US testing)",
+    "regex": "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+  },
+  {
+    "name": "Generic Email + Password Combo",
+    "regex": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}\\s*[:=]\\s*['\"]?[^\\s'\"]{6,}"
+  },
+  {
+    "name": "Hardcoded Connection String",
+    "regex": "(?i)(Server|Data Source|User ID|Password|PWD)=[^;\"']+"
+  },
+  {
+    "name": "Azure SAS Token",
+    "regex": "sv=\\d{4}-\\d{2}-\\d{2}&ss=[a-z]+&srt=[a-z]+&sp=[a-z]+&se=[^&]+&st=[^&]+&spr=[a-z]+&sig=[A-Za-z0-9%]+"
+  },
+  {
+    "name": "GCP Service Account Key Indicator",
+    "regex": "\"type\":\\s*\"service_account\""
+  },
+  {
+    "name": "GCP Private Key ID",
+    "regex": "\"private_key_id\":\\s*\"[a-f0-9]{40}\""
+  },
+  {
+    "name": "GCP Client Email",
+    "regex": "\"client_email\":\\s*\"[a-z0-9-]+@[a-z0-9-]+\\.iam\\.gserviceaccount\\.com\""
+  },
+  {
+    "name": "IBM Cloud API Key",
+    "regex": "(?i)ibm.{0,20}['\"][A-Za-z0-9_-]{40,}['\"]"
+  },
+  {
+    "name": "Oracle Cloud API Key",
+    "regex": "(?i)oracle.{0,20}['\"][A-Za-z0-9+/]{40,}['\"]"
+  },
+  {
+    "name": "Alibaba Cloud Access Key",
+    "regex": "LTAI[0-9A-Za-z]{12,20}"
+  },
+  {
+    "name": "Tencent Cloud Secret ID",
+    "regex": "AKID[0-9A-Za-z]{32}"
+  },
+  {
+    "name": "Yandex Access Key",
+    "regex": "(?i)yandex.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Generic High Entropy Base64 (40+)",
+    "regex": "[A-Za-z0-9+/]{40,}={0,2}"
+  },
+  {
+    "name": "Potential Secret in ENV Style",
+    "regex": "(?i)(SECRET|TOKEN|KEY|PASSWORD|PASSWD|APIKEY|API_KEY)[A-Z0-9_]*=\\S{8,}"
+  },
+  {
+    "name": "Potential Secret in JSON Field",
+    "regex": "\"(secret|token|password|api_key|apikey|access_token)\"\\s*:\\s*\"[^\"]{10,}\""
+  },
+  {
+    "name": "Potential Secret in YAML",
+    "regex": "(?i)(secret|token|password|api[_-]?key)\\s*:\\s*['\"]?[^\\s'\"]{10,}"
+  },
+  {
+    "name": "Potential Secret in .env",
+    "regex": "(?i)^[A-Z0-9_]*(SECRET|TOKEN|KEY|PASSWORD|PASS|APIKEY)[A-Z0-9_]*=.+"
+  },
+  {
+    "name": "Git Credential",
+    "regex": "https://[^:]+:[^@]+@github\\.com"
+  },
+  {
+    "name": "GitLab Credential",
+    "regex": "https://[^:]+:[^@]+@gitlab\\.com"
+  },
+  {
+    "name": "Bitbucket Credential",
+    "regex": "https://[^:]+:[^@]+@bitbucket\\.org"
+  },
+  {
+    "name": "Generic HTTP Basic in URL",
+    "regex": "https?://[^/\\s:]+:[^@/\\s]+@"
+  },
+  {
+    "name": "Long Random Looking String",
+    "regex": "[A-Za-z0-9]{40,}"
+  },
+  {
+    "name": "Potential PEM Certificate",
+    "regex": "-----BEGIN CERTIFICATE-----"
+  },
+  {
+    "name": "Potential Encrypted Private Key",
+    "regex": "-----BEGIN ENCRYPTED PRIVATE KEY-----"
+  },
+  {
+    "name": "Potential DSA Private Key",
+    "regex": "-----BEGIN DSA PRIVATE KEY-----"
+  },
+  {
+    "name": "Potential EC Private Key",
+    "regex": "-----BEGIN EC PRIVATE KEY-----"
+  },
+  {
+    "name": "Potential PuTTY Private Key",
+    "regex": "PuTTY-User-Key-File"
+  },
+  {
+    "name": "AWS Cognito Identity Pool",
+    "regex": "us-[a-z]+-\\d:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+  },
+  {
+    "name": "Firebase API Key",
+    "regex": "AIza[0-9A-Za-z\\\\-_]{35}"
+  },
+  {
+    "name": "Mapbox Access Token",
+    "regex": "pk\\.[A-Za-z0-9]{60,}"
+  },
+  {
+    "name": "Mapbox Secret Token",
+    "regex": "sk\\.[A-Za-z0-9]{60,}"
+  },
+  {
+    "name": "HERE API Key",
+    "regex": "(?i)here.{0,20}['\"][A-Za-z0-9_-]{20,}['\"]"
+  },
+  {
+    "name": "TomTom API Key",
+    "regex": "(?i)tomtom.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "OpenWeatherMap API Key",
+    "regex": "(?i)openweathermap.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Generic 32-char Hex Key",
+    "regex": "\\b[a-f0-9]{32}\\b"
+  },
+  {
+    "name": "Generic 40-char Hex Key",
+    "regex": "\\b[a-f0-9]{40}\\b"
+  },
+  {
+    "name": "Generic 64-char Hex Key",
+    "regex": "\\b[a-f0-9]{64}\\b"
+  },
+  {
+    "name": "Potential Slack Bot Token",
+    "regex": "xoxb-[0-9]{10,13}-[0-9]{10,13}-[A-Za-z0-9]{24}"
+  },
+  {
+    "name": "Potential Slack User Token",
+    "regex": "xoxp-[0-9]{10,13}-[0-9]{10,13}-[0-9]{10,13}-[A-Za-z0-9]{32}"
+  },
+  {
+    "name": "Potential Slack App Token",
+    "regex": "xapp-[0-9]-[A-Z0-9]{10,}-[0-9]{10,}-[A-Za-z0-9]{64}"
+  },
+  {
+    "name": "Discord User Token (legacy style)",
+    "regex": "[A-Za-z0-9_-]{23,28}\\.[A-Za-z0-9_-]{6,7}\\.[A-Za-z0-9_-]{27,}"
+  },
+  {
+    "name": "Telegram API Hash",
+    "regex": "(?i)telegram.{0,20}['\"][a-f0-9]{32}['\"]"
+  },
+  {
+    "name": "Telegram API ID",
+    "regex": "(?i)telegram.{0,20}['\"][0-9]{5,10}['\"]"
+  },
+  {
+    "name": "Generic Authorization Header",
+    "regex": "(?i)Authorization:\\s*(Bearer|Basic|Token)\\s+\\S+"
+  },
+  {
+    "name": "Potential Cookie with Auth",
+    "regex": "(?i)(session|auth|token|sid)=[A-Za-z0-9_-]{16,}"
+  },
+  {
+    "name": "Hardcoded DB Password",
+    "regex": "(?i)(db_password|database_password|mysql_password|postgres_password)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Hardcoded Redis Password",
+    "regex": "(?i)redis.{0,20}(password|auth)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential SMTP Credentials",
+    "regex": "(?i)(smtp|mail).{0,30}(password|pass|pwd)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential FTP Credentials",
+    "regex": "(?i)ftp.{0,20}(password|pass|user)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential SSH Password",
+    "regex": "(?i)ssh.{0,20}(password|passphrase)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential VPN Credentials",
+    "regex": "(?i)vpn.{0,20}(password|secret|key)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Generic Config Secret",
+    "regex": "(?i)\"(client_secret|app_secret|app_key|private_key|secret_key)\"\\s*:\\s*\"[^\"]+\""
+  },
+  {
+    "name": "Potential OAuth Client Secret",
+    "regex": "(?i)(client_secret|clientsecret)\\s*[=:]\\s*['\"][A-Za-z0-9_-]{10,}['\"]"
+  },
+  {
+    "name": "Potential OAuth Client ID",
+    "regex": "(?i)(client_id|clientid)\\s*[=:]\\s*['\"][A-Za-z0-9_-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Webhook Secret",
+    "regex": "(?i)(webhook_secret|whsec)[_-]?[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Stripe Webhook Secret",
+    "regex": "whsec_[A-Za-z0-9]{24,}"
+  },
+  {
+    "name": "GitHub Webhook Secret",
+    "regex": "(?i)github.{0,20}(webhook|secret)[\\s=:\"']{0,10}[A-Za-z0-9]{20,}"
+  },
+  {
+    "name": "Generic Long Alphanumeric Token",
+    "regex": "\\b[A-Za-z0-9]{50,}\\b"
+  },
+  {
+    "name": "Potential Base64 JWT Header",
+    "regex": "eyJhbGciOiJ[A-Za-z0-9_-]+"
+  },
+  {
+    "name": "Potential Encoded Credentials",
+    "regex": "(?i)(basic|bearer)\\s+[A-Za-z0-9+/=]{20,}"
+  },
+  {
+    "name": "AWS Root Account Key Indicator",
+    "regex": "AKIA[0-9A-Z]{16}"
+  },
+  {
+    "name": "Potential IAM Role ARN",
+    "regex": "arn:aws:iam::[0-9]{12}:role/[A-Za-z0-9_+=,.@-]+"
+  },
+  {
+    "name": "Potential S3 Bucket Policy Secret",
+    "regex": "(?i)s3.{0,30}(secret|key|token)[\\s=:\"']{0,10}[A-Za-z0-9/+=]{20,}"
+  },
+  {
+    "name": "Potential Lambda Environment Secret",
+    "regex": "(?i)(lambda|function).{0,30}(secret|key|token|password)"
+  },
+  {
+    "name": "Potential ECS Task Secret",
+    "regex": "(?i)ecs.{0,20}(secret|password|token)"
+  },
+  {
+    "name": "Potential Kubernetes Secret",
+    "regex": "(?i)kind:\\s*Secret"
+  },
+  {
+    "name": "Potential Docker Secret",
+    "regex": "(?i)docker.{0,20}(secret|password|token)"
+  },
+  {
+    "name": "Potential Ansible Vault Password",
+    "regex": "(?i)ansible.{0,20}(vault|password)"
+  },
+  {
+    "name": "Potential Terraform Sensitive",
+    "regex": "(?i)sensitive\\s*=\\s*true"
+  },
+  {
+    "name": "Potential Helm Secret",
+    "regex": "(?i)helm.{0,20}(secret|password)"
+  },
+  {
+    "name": "Potential Consul Token",
+    "regex": "(?i)consul.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Nomad Token",
+    "regex": "(?i)nomad.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Vault Root Token",
+    "regex": "hvr\\.[A-Za-z0-9]{24,}"
+  },
+  {
+    "name": "Potential Boundary Token",
+    "regex": "(?i)boundary.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Waypoint Token",
+    "regex": "(?i)waypoint.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Packer Token",
+    "regex": "(?i)packer.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Vagrant Cloud Token",
+    "regex": "(?i)vagrant.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Terraform Cloud Token",
+    "regex": "(?i)tfe?[_-]?token['\"]?[\\s:=]+['\"]?[A-Za-z0-9.]{20,}"
+  },
+  {
+    "name": "Potential Sentinel Token",
+    "regex": "(?i)sentinel.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Boundary Worker Auth",
+    "regex": "(?i)boundary.{0,30}(worker|auth).{0,20}['\"][A-Za-z0-9-]{20,}"
+  },
+  {
+    "name": "Potential Cloudflare Tunnel Token",
+    "regex": "eyJhIjoi[A-Za-z0-9_-]+"
+  },
+  {
+    "name": "Potential ngrok Auth Token",
+    "regex": "(?i)ngrok.{0,20}['\"][0-9a-zA-Z_]{20,}['\"]"
+  },
+  {
+    "name": "Potential localtunnel",
+    "regex": "(?i)localtunnel.{0,20}(subdomain|password)"
+  },
+  {
+    "name": "Potential serveo",
+    "regex": "(?i)serveo.{0,20}(key|password)"
+  },
+  {
+    "name": "Potential pagekite",
+    "regex": "(?i)pagekite.{0,20}(secret|password)"
+  },
+  {
+    "name": "Potential Cloudflare Access",
+    "regex": "(?i)cloudflare.{0,30}(access|service).{0,20}(token|key)"
+  },
+  {
+    "name": "Potential Zero Trust Token",
+    "regex": "(?i)(zero.?trust|ztna|sase).{0,20}(token|key|secret)"
+  },
+  {
+    "name": "Potential WireGuard Private Key",
+    "regex": "(?i)PrivateKey\\s*=\\s*[A-Za-z0-9+/]{43}="
+  },
+  {
+    "name": "Potential OpenVPN Key",
+    "regex": "(?i)-----BEGIN (RSA |EC )?PRIVATE KEY-----"
+  },
+  {
+    "name": "Potential IPSec PSK",
+    "regex": "(?i)(psk|pre.?shared.?key)\\s*[=:]\\s*['\"][A-Za-z0-9+/=]{16,}['\"]"
+  },
+  {
+    "name": "Potential RADIUS Secret",
+    "regex": "(?i)radius.{0,20}(secret|key)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential LDAP Bind Password",
+    "regex": "(?i)ldap.{0,30}(bind.?password|password)\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential Kerberos Key",
+    "regex": "(?i)kerberos.{0,20}(key|password|secret)"
+  },
+  {
+    "name": "Potential SAML Certificate",
+    "regex": "(?i)saml.{0,30}(certificate|private.?key|secret)"
+  },
+  {
+    "name": "Potential OIDC Client Secret",
+    "regex": "(?i)oidc.{0,20}(client.?secret|secret)"
+  },
+  {
+    "name": "Potential OAuth2 Client Secret",
+    "regex": "(?i)oauth2?.{0,20}(client.?secret|secret)"
+  },
+  {
+    "name": "Potential JWT Signing Key",
+    "regex": "(?i)(jwt|jws|jwe).{0,20}(secret|key|signing)"
+  },
+  {
+    "name": "Potential Session Secret",
+    "regex": "(?i)(session|cookie).{0,20}(secret|key)"
+  },
+  {
+    "name": "Potential CSRF Token Secret",
+    "regex": "(?i)csrf.{0,20}(secret|token|key)"
+  },
+  {
+    "name": "Potential Encryption Key",
+    "regex": "(?i)(encryption|encrypt|aes|des|rsa).{0,20}(key|secret)"
+  },
+  {
+    "name": "Potential Signing Key",
+    "regex": "(?i)(signing|sign).{0,20}(key|secret)"
+  },
+  {
+    "name": "Potential Master Key",
+    "regex": "(?i)master.?key\\s*[=:]\\s*['\"][A-Za-z0-9+/=]{16,}['\"]"
+  },
+  {
+    "name": "Potential Root Password",
+    "regex": "(?i)root.?password\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential Admin Password",
+    "regex": "(?i)admin.?password\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential Default Password",
+    "regex": "(?i)default.?password\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential Temp Password",
+    "regex": "(?i)temp.?password\\s*[=:]\\s*['\"][^'\"]+['\"]"
+  },
+  {
+    "name": "Potential Reset Token",
+    "regex": "(?i)(reset|recovery).{0,20}(token|key|code)\\s*[=:]\\s*['\"][A-Za-z0-9]{16,}['\"]"
+  },
+  {
+    "name": "Potential Invite Token",
+    "regex": "(?i)invite.?token\\s*[=:]\\s*['\"][A-Za-z0-9]{16,}['\"]"
+  },
+  {
+    "name": "Potential Activation Key",
+    "regex": "(?i)(activation|license).{0,20}(key|code)\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential License Key",
+    "regex": "(?i)license.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Serial Key",
+    "regex": "(?i)serial.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Product Key",
+    "regex": "(?i)product.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Registration Key",
+    "regex": "(?i)registration.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Coupon Code",
+    "regex": "(?i)(coupon|promo).?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{6,}['\"]"
+  },
+  {
+    "name": "Potential Discount Code",
+    "regex": "(?i)discount.?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{6,}['\"]"
+  },
+  {
+    "name": "Potential Voucher Code",
+    "regex": "(?i)voucher.?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{6,}['\"]"
+  },
+  {
+    "name": "Potential Gift Card Code",
+    "regex": "(?i)gift.?card.?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{8,}['\"]"
+  },
+  {
+    "name": "Potential Promo Code",
+    "regex": "(?i)promo.?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{6,}['\"]"
+  },
+  {
+    "name": "Potential Referral Code",
+    "regex": "(?i)referral.?code\\s*[=:]\\s*['\"][A-Za-z0-9-]{6,}['\"]"
+  },
+  {
+    "name": "Potential Affiliate Key",
+    "regex": "(?i)affiliate.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Partner Key",
+    "regex": "(?i)partner.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Merchant Key",
+    "regex": "(?i)merchant.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Publisher Key",
+    "regex": "(?i)publisher.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Advertiser Key",
+    "regex": "(?i)advertiser.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Tracking ID",
+    "regex": "(?i)tracking.?id\\s*[=:]\\s*['\"][A-Za-z0-9-]{8,}['\"]"
+  },
+  {
+    "name": "Potential Analytics Key",
+    "regex": "(?i)analytics.?key\\s*[=:]\\s*['\"][A-Za-z0-9-]{10,}['\"]"
+  },
+  {
+    "name": "Potential Pixel ID",
+    "regex": "(?i)pixel.?id\\s*[=:]\\s*['\"][0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdSense Client",
+    "regex": "ca-pub-[0-9]{16}"
+  },
+  {
+    "name": "Potential Google Analytics UA",
+    "regex": "UA-[0-9]{4,10}-[0-9]{1,4}"
+  },
+  {
+    "name": "Potential Google Analytics G-",
+    "regex": "G-[A-Z0-9]{10}"
+  },
+  {
+    "name": "Potential Facebook Pixel",
+    "regex": "(?i)fbq\\(['\"]init['\"],\\s*['\"][0-9]{15,16}['\"]"
+  },
+  {
+    "name": "Potential Hotjar Site ID",
+    "regex": "(?i)hotjar.{0,20}['\"][0-9]{7,}['\"]"
+  },
+  {
+    "name": "Potential Clarity Project ID",
+    "regex": "(?i)clarity.{0,20}['\"][a-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential FullStory Org ID",
+    "regex": "(?i)fullstory.{0,20}['\"][A-Z0-9]{5,}['\"]"
+  },
+  {
+    "name": "Potential LogRocket App ID",
+    "regex": "(?i)logrocket.{0,20}['\"][A-Za-z0-9/]{10,}['\"]"
+  },
+  {
+    "name": "Potential Sentry Project",
+    "regex": "(?i)sentry.{0,20}(dsn|project|key)"
+  },
+  {
+    "name": "Potential Bugsnag Project",
+    "regex": "(?i)bugsnag.{0,20}(api.?key|project)"
+  },
+  {
+    "name": "Potential Rollbar Project",
+    "regex": "(?i)rollbar.{0,20}(access.?token|project)"
+  },
+  {
+    "name": "Potential Airbrake Project",
+    "regex": "(?i)airbrake.{0,20}(project.?key|api.?key)"
+  },
+  {
+    "name": "Potential Honeybadger Key",
+    "regex": "(?i)honeybadger.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Raygun API Key",
+    "regex": "(?i)raygun.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential TrackJS Token",
+    "regex": "(?i)trackjs.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential AppSignal Push Key",
+    "regex": "(?i)appsignal.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Scout APM Key",
+    "regex": "(?i)scout.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential New Relic App",
+    "regex": "(?i)new.?relic.{0,20}(license|api|insight).?key"
+  },
+  {
+    "name": "Potential Datadog App Key",
+    "regex": "(?i)datadog.{0,20}(app.?key|api.?key)"
+  },
+  {
+    "name": "Potential Dynatrace Token",
+    "regex": "(?i)dynatrace.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential AppDynamics Key",
+    "regex": "(?i)appdynamics.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Splunk Token",
+    "regex": "(?i)splunk.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Elastic Cloud ID",
+    "regex": "(?i)elastic.{0,20}(cloud.?id|api.?key)"
+  },
+  {
+    "name": "Potential Kibana Token",
+    "regex": "(?i)kibana.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Logstash Key",
+    "regex": "(?i)logstash.{0,20}(password|key|secret)"
+  },
+  {
+    "name": "Potential Fluentd Key",
+    "regex": "(?i)fluentd?.{0,20}(password|key|secret)"
+  },
+  {
+    "name": "Potential Fluent Bit Key",
+    "regex": "(?i)fluent.?bit.{0,20}(password|key|secret)"
+  },
+  {
+    "name": "Potential Grafana API Key",
+    "regex": "(?i)grafana.{0,20}['\"][A-Za-z0-9_-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Prometheus Token",
+    "regex": "(?i)prometheus.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Alertmanager Key",
+    "regex": "(?i)alertmanager.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Thanos Token",
+    "regex": "(?i)thanos.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Cortex Token",
+    "regex": "(?i)cortex.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Loki Token",
+    "regex": "(?i)loki.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Tempo Token",
+    "regex": "(?i)tempo.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Jaeger Token",
+    "regex": "(?i)jaeger.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential Zipkin Token",
+    "regex": "(?i)zipkin.{0,20}(token|password|secret)"
+  },
+  {
+    "name": "Potential OpenTelemetry Key",
+    "regex": "(?i)otel|opentelemetry.{0,20}(token|key|secret)"
+  },
+  {
+    "name": "Potential Honeycomb API Key",
+    "regex": "(?i)honeycomb.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Lightstep Token",
+    "regex": "(?i)lightstep.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Chronosphere Token",
+    "regex": "(?i)chronosphere.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Observe Inc Token",
+    "regex": "(?i)observe.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Sumo Logic Key",
+    "regex": "(?i)sumo.?logic.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Loggly Token",
+    "regex": "(?i)loggly.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Papertrail Token",
+    "regex": "(?i)papertrail.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Logentries Token",
+    "regex": "(?i)logentries.{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential Scalyr Key",
+    "regex": "(?i)scalyr.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential LogDNA Key",
+    "regex": "(?i)logdna.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Mezmo Key",
+    "regex": "(?i)mezmo.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Axiom Token",
+    "regex": "(?i)axiom.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Better Stack Token",
+    "regex": "(?i)better.?stack|logtail.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Highlight.io Key",
+    "regex": "(?i)highlight.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential OpenReplay Key",
+    "regex": "(?i)openreplay.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential PostHog Key",
+    "regex": "(?i)posthog.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Amplitude Key",
+    "regex": "(?i)amplitude.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Potential Mixpanel Key",
+    "regex": "(?i)mixpanel.{0,20}['\"][0-9a-f]{32}['\"]"
+  },
+  {
+    "name": "Potential Heap Key",
+    "regex": "(?i)heap.{0,20}['\"][0-9]{8,12}['\"]"
+  },
+  {
+    "name": "Potential Kissmetrics Key",
+    "regex": "(?i)kissmetrics.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Segment Key",
+    "regex": "(?i)segment.{0,20}['\"][A-Za-z0-9]{32}['\"]"
+  },
+  {
+    "name": "Potential RudderStack Key",
+    "regex": "(?i)rudderstack.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential mParticle Key",
+    "regex": "(?i)mparticle.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Tealium Key",
+    "regex": "(?i)tealium.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Adobe Analytics Key",
+    "regex": "(?i)adobe.{0,20}(analytics|marketing).{0,20}(key|token)"
+  },
+  {
+    "name": "Potential Google Tag Manager",
+    "regex": "GTM-[A-Z0-9]{6,8}"
+  },
+  {
+    "name": "Potential Google Optimize",
+    "regex": "OPT-[A-Z0-9]{6,8}"
+  },
+  {
+    "name": "Potential Google Ads ID",
+    "regex": "AW-[0-9]{9,12}"
+  },
+  {
+    "name": "Potential Microsoft Ads",
+    "regex": "(?i)uetq|bing.?ads.{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential LinkedIn Insight",
+    "regex": "(?i)linkedin.{0,20}(insight|partner).{0,20}['\"][0-9]{6,10}['\"]"
+  },
+  {
+    "name": "Potential Twitter Pixel",
+    "regex": "(?i)twitter.{0,20}(pixel|conversion).{0,20}['\"][A-Za-z0-9]{5,}['\"]"
+  },
+  {
+    "name": "Potential Pinterest Tag",
+    "regex": "(?i)pinterest.{0,20}(tag|pixel).{0,20}['\"][0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Snapchat Pixel",
+    "regex": "(?i)snapchat.{0,20}(pixel|tag).{0,20}['\"][A-Za-z0-9-]{20,}['\"]"
+  },
+  {
+    "name": "Potential TikTok Pixel",
+    "regex": "(?i)tiktok.{0,20}(pixel|tag).{0,20}['\"][A-Za-z0-9]{20,}['\"]"
+  },
+  {
+    "name": "Potential Reddit Pixel",
+    "regex": "(?i)reddit.{0,20}(pixel|tag).{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Quora Pixel",
+    "regex": "(?i)quora.{0,20}(pixel|tag).{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Outbrain Key",
+    "regex": "(?i)outbrain.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Taboola Key",
+    "regex": "(?i)taboola.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Criteo Key",
+    "regex": "(?i)criteo.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdRoll Key",
+    "regex": "(?i)adroll.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Perfect Audience",
+    "regex": "(?i)perfect.?audience.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Retargetly Key",
+    "regex": "(?i)retargetly.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential RTB House Key",
+    "regex": "(?i)rtb.?house.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential The Trade Desk",
+    "regex": "(?i)the.?trade.?desk|ttd.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential MediaMath Key",
+    "regex": "(?i)mediamath.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AppNexus Key",
+    "regex": "(?i)appnexus|xandr.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential OpenX Key",
+    "regex": "(?i)openx.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential PubMatic Key",
+    "regex": "(?i)pubmatic.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Rubicon Key",
+    "regex": "(?i)rubicon|magnite.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Index Exchange",
+    "regex": "(?i)index.?exchange.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Sovrn Key",
+    "regex": "(?i)sovrn.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential TripleLift Key",
+    "regex": "(?i)triplelift.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Sharethrough Key",
+    "regex": "(?i)sharethrough.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Yieldmo Key",
+    "regex": "(?i)yieldmo.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential GumGum Key",
+    "regex": "(?i)gumgum.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential DistroScale Key",
+    "regex": "(?i)distroscale.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Nativo Key",
+    "regex": "(?i)nativo.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Taboola Newsroom",
+    "regex": "(?i)taboola.?newsroom.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Outbrain Amplify",
+    "regex": "(?i)outbrain.?amplify.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Revcontent Key",
+    "regex": "(?i)revcontent.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Content.ad Key",
+    "regex": "(?i)content\\.ad.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Mgid Key",
+    "regex": "(?i)mgid.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdBlade Key",
+    "regex": "(?i)adblade.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Yahoo Gemini",
+    "regex": "(?i)yahoo.?gemini|verizon.?media.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Amazon Advertising",
+    "regex": "(?i)amazon.?advertising|ams.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Walmart Connect",
+    "regex": "(?i)walmart.?connect.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Target Ads",
+    "regex": "(?i)target.?ads|roundel.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Criteo Retail",
+    "regex": "(?i)criteo.?retail.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential The Trade Desk Retail",
+    "regex": "(?i)ttd.?retail.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Amazon DSP",
+    "regex": "(?i)amazon.?dsp.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Google DV360",
+    "regex": "(?i)dv360|display.?video.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Meta Advantage+",
+    "regex": "(?i)meta.?advantage|facebook.?advantage.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential TikTok Ads Manager",
+    "regex": "(?i)tiktok.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Snap Ads",
+    "regex": "(?i)snap.?ads|snapchat.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Pinterest Ads",
+    "regex": "(?i)pinterest.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential LinkedIn Campaign",
+    "regex": "(?i)linkedin.?campaign|linkedin.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Twitter Ads",
+    "regex": "(?i)twitter.?ads|x.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Reddit Ads",
+    "regex": "(?i)reddit.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Quora Ads",
+    "regex": "(?i)quora.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Spotify Ads",
+    "regex": "(?i)spotify.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Pandora Ads",
+    "regex": "(?i)pandora.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential iHeart Ads",
+    "regex": "(?i)iheart.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Roku Ads",
+    "regex": "(?i)roku.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Samsung Ads",
+    "regex": "(?i)samsung.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential LG Ads",
+    "regex": "(?i)lg.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Vizio Ads",
+    "regex": "(?i)vizio.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Amazon Fire TV Ads",
+    "regex": "(?i)fire.?tv.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Apple Search Ads",
+    "regex": "(?i)apple.?search.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Google UAC",
+    "regex": "(?i)uac|universal.?app.?campaign.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Meta App Ads",
+    "regex": "(?i)meta.?app.?ads|facebook.?app.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Unity Ads",
+    "regex": "(?i)unity.?ads.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential ironSource Key",
+    "regex": "(?i)ironsource.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AppLovin Key",
+    "regex": "(?i)applovin.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Vungle Key",
+    "regex": "(?i)vungle.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Chartboost Key",
+    "regex": "(?i)chartboost.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdColony Key",
+    "regex": "(?i)adcolony.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential InMobi Key",
+    "regex": "(?i)inmobi.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential MoPub Key",
+    "regex": "(?i)mopub.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Fyber Key",
+    "regex": "(?i)fyber.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Smaato Key",
+    "regex": "(?i)smaato.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Inneractive Key",
+    "regex": "(?i)inneractive|fyber.?marketplace.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Digital Turbine",
+    "regex": "(?i)digital.?turbine.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Tapjoy Key",
+    "regex": "(?i)tapjoy.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential OfferToro Key",
+    "regex": "(?i)offertoro.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdGate Media",
+    "regex": "(?i)adgate.?media.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdGem Key",
+    "regex": "(?i)adgem.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AyeT Studios",
+    "regex": "(?i)ayet.?studios.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Persona.ly Key",
+    "regex": "(?i)persona\\.ly.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AdAction Key",
+    "regex": "(?i)adaction.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential MobVista Key",
+    "regex": "(?i)mobvista|mintegral.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential AppNext Key",
+    "regex": "(?i)appnext.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential StartApp Key",
+    "regex": "(?i)startapp.{0,20}['\"][A-Za-z0-9]{10,}['\"]"
+  },
+  {
+    "name": "Potential Unity Ads Game ID",
+    "regex": "(?i)unity.{0,20}(game.?id|project.?id)['\"][0-9]{5,}['\"]"
+  },
+  {
+    "name": "Potential ironSource App Key",
+    "regex": "(?i)ironsource.{0,20}(app.?key|secret.?key)"
+  },
+  {
+    "name": "Potential AppLovin SDK Key",
+    "regex": "(?i)applovin.{0,20}(sdk.?key|api.?key)"
+  },
+  {
+    "name": "Potential Vungle App ID",
+    "regex": "(?i)vungle.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential Chartboost App ID",
+    "regex": "(?i)chartboost.{0,20}(app.?id|app.?signature)"
+  },
+  {
+    "name": "Potential AdColony App ID",
+    "regex": "(?i)adcolony.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential InMobi Account ID",
+    "regex": "(?i)inmobi.{0,20}(account.?id|api.?key)"
+  },
+  {
+    "name": "Potential MoPub Ad Unit",
+    "regex": "(?i)mopub.{0,20}(ad.?unit|api.?key)"
+  },
+  {
+    "name": "Potential Fyber App ID",
+    "regex": "(?i)fyber.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential Smaato Publisher ID",
+    "regex": "(?i)smaato.{0,20}(publisher.?id|api.?key)"
+  },
+  {
+    "name": "Potential Digital Turbine Key",
+    "regex": "(?i)digital.?turbine.{0,20}(api.?key|app.?id)"
+  },
+  {
+    "name": "Potential Tapjoy SDK Key",
+    "regex": "(?i)tapjoy.{0,20}(sdk.?key|api.?key)"
+  },
+  {
+    "name": "Potential OfferToro Pub ID",
+    "regex": "(?i)offertoro.{0,20}(pub.?id|api.?key)"
+  },
+  {
+    "name": "Potential AdGate Media Aff ID",
+    "regex": "(?i)adgate.?media.{0,20}(aff.?id|api.?key)"
+  },
+  {
+    "name": "Potential AdGem App ID",
+    "regex": "(?i)adgem.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential AyeT Studios ID",
+    "regex": "(?i)ayet.?studios.{0,20}(id|api.?key)"
+  },
+  {
+    "name": "Potential Persona.ly App ID",
+    "regex": "(?i)persona\\.ly.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential AdAction App ID",
+    "regex": "(?i)adaction.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential MobVista App ID",
+    "regex": "(?i)mobvista|mintegral.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential AppNext App ID",
+    "regex": "(?i)appnext.{0,20}(app.?id|api.?key)"
+  },
+  {
+    "name": "Potential StartApp App ID",
+    "regex": "(?i)startapp.{0,20}(app.?id|api.?key)"
+  }
+]
