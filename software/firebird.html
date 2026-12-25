@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firebird 13.0.0</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      line-height: 1.65;
+      padding: 56px 24px 100px;
+      max-width: 640px;
+      margin: 0 auto;
+      font-size: 15px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 36px;
+      font-weight: 400;
+    }
+
+    h2 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #444;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: #333;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-bottom: 6px;
+    }
+
+    li {
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    .note {
+      background: #f8f8f8;
+      border: 1px solid #eee;
+      padding: 14px 16px;
+      margin: 20px 0;
+      font-size: 0.92rem;
+      color: #333;
+      border-radius: 2px;
+    }
+
+    code {
+      background: #f2f2f2;
+      padding: 2px 6px;
+      border-radius: 2px;
+      font-size: 0.88em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .image-section {
+      margin: 48px 0 32px;
+      text-align: center;
+    }
+
+    .image-section img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .download-section {
+      margin-top: 24px;
+      text-align: center;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 52px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      border-radius: 0;
+      min-width: 240px;
+      transition: background 0.15s ease;
+    }
+
+    .download-btn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Firebird</h1>
+  <div class="meta">A Modified ATS-20+ Firmware</div>
+
+  <p>
+    Custom firmware for the ATS-20+. Based on work by Goshante and PU2CLR.
+  </p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>FM, LW, MW, SW/CB, LSB, USB, CW</li>
+    <li>CW bandwidth 500 Hz - 4 kHz</li>
+    <li>Experimental CW decoder</li>
+    <li>Squelch</li>
+    <li>Noise reduction</li>
+    <li>High / low pass filters</li>
+    <li>RF gain slider</li>
+    <li>Improved RDS</li>
+    <li>Band labels</li>
+    <li>UTC clock</li>
+    <li>Signal and battery indicators</li>
+  </ul>
+
+  <h2>Flashing</h2>
+  <p>Use AVRDUDESS with the following settings:</p>
+  <ul>
+    <li>Programmer: Arduino STK500 v1</li>
+    <li>MCU: ATmega328P</li>
+    <li>Baud rate: can vary - start with 115200</li>
+  </ul>
+
+  <div class="note">
+    Click <strong>Detect</strong> under the MCU section in AVRDUDESS to confirm the correct chip before flashing.
+  </div>
+
+  <h2>Controls</h2>
+  <ul>
+    <li>Hold Knob on boot > Factory reset</li>
+    <li>Hold STEP on boot > UTC settings</li>
+    <li>Hold BW on boot >- Information screen</li>
+    <li>Hold VOL+ and VOL- > Squelch and filters</li>
+    <li>Hold AGC > RF gain slider</li>
+    <li>Press AGC > Screen on/off</li>
+  </ul>
+
+  <h2>Known issues</h2>
+  <ul>
+    <li>UTC clock does not retain time after power off</li>
+    <li>AM/FM scan options removed from original fork</li>
+  </ul>
+
+  <div class="image-section">
+    <img src="https://furpri.de/src/ats.png" alt="Firebird Imagery">
+  </div>
+
+  <div class="download-section">
+    <a href="https://furpri.de/src/firebirdv13.hex" download class="download-btn">
+      Download .hex
+    </a>
+  </div>
+
+</body>
+</html>
